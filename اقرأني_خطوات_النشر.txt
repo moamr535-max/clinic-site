@@ -1,0 +1,26 @@
+خطوات نشر الموقع على GitHub Pages (مجاني) وربط لوحة التحكم
+=========================================================
+
+أولا: النشر (مرة واحدة)
+1) اعمل حساب مجاني على github.com (إيميل + باسورد).
+2) اضغط علامة + فوق ثم New repository. الاسم مثلا clinic-site. اختار Public. اضغط Create repository.
+3) في صفحة المستودع اضغط "uploading an existing file". فك ضغط الملف ثم اسحب كل محتوياته جوه الصفحة (index.html و admin.html و data.json و viewer.js و فولدر img و فولدر vendor وملف .nojekyll). استنى الرفع يخلص، واضغط Commit changes.
+   ملحوظة: لو الموبايل ما بيرفعش فولدرات، استخدم كمبيوتر في الخطوة دي.
+4) روح Settings ثم Pages. في Source اختار Deploy from a branch. Branch: main و Folder: / (root). اضغط Save.
+5) بعد دقيقة لـ10 دقايق هيظهر لك الرابط: https://اسم-حسابك.github.io/clinic-site/
+
+ثانيا: ربط لوحة التحكم (مرة واحدة)
+1) افتح github.com/settings/personal-access-tokens/new
+2) Token name: clinic. Expiration: أطول مدة. Repository access: Only select repositories واختار clinic-site.
+3) Permissions ثم Repository permissions: خلّي Contents على Read and write.
+4) Generate token وانسخ التوكن (بيظهر مرة واحدة).
+5) افتح: https://اسم-حسابك.github.io/clinic-site/admin.html
+6) تبويب "الربط والنشر": الصق التوكن (اسم الحساب والمستودع بيتملوا لوحدهم) واضغط "حفظ واختبار الاتصال".
+
+ثالثا: التعديل اليومي
+عدّل أي بيانات أو صور من اللوحة واضغط "حفظ ونشر". التغيير بيظهر على الموقع في دقيقة أو اتنين (أحيانا لحد 10 دقايق) واللوحة بتقولك لما يظهر.
+
+مهم
+- التوكن زي الباسورد، ما تبعتهوش لأي حد، وبيتحفظ على جهازك بس.
+- لو ضاع أو اتسرب: امسحه من إعدادات GitHub واعمل واحد جديد.
+- مين عنده رابط admin.html يشوف الصفحة بس، ما يقدرش يحفظ من غير التوكن.
